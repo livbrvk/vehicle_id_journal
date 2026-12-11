@@ -1,0 +1,11 @@
+data/
+results/
+output/
+trash/
+removal_folder/
+figs/
+*.csv
+*.pkl
+*.png
+__pycache__/
+.venv/
